@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "botproxy": {
+      "type": "http",
+      "url": "https://api.botproxy.net/mcp",
+      "headers": {
+        "X-Api-Key": "${BOTPROXY_API_KEY}"
+      }
+    }
+  }
+}

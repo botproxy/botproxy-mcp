@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.botproxy/mcp",
+  "title": "BotProxy",
+  "description": "Web access for AI agents: fetch pages from other countries, run Chrome, find out why a page fails.",
+  "version": "1.0.0",
+  "websiteUrl": "https://botproxy.com/docs#mcp-server",
+  "repository": {
+    "url": "https://github.com/botproxy/botproxy-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://botproxy.com/static/img/icon_192x192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.botproxy.net/mcp",
+      "headers": [
+        {
+          "name": "X-Api-Key",
+          "description": "BotProxy API key. Create one at https://botproxy.com/app/api-tokens/",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

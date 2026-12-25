@@ -1,0 +1,5 @@
+.env
+*.pem
+*.key
+.mcpregistry_*
+__pycache__/
