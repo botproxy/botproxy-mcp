@@ -1,5 +1,7 @@
 # BotProxy MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-botproxy-botproxy-mcp-5329e427/badge.svg)](https://www.tensorblock.co/mcp/servers/github-botproxy-botproxy-mcp-5329e427)
+
 Web access for AI agents over the [Model Context Protocol](https://modelcontextprotocol.io).
 Your agent can read a page as Markdown from a country you choose, run its
 JavaScript, drive a cloud Chrome, and find out why a page failed.
